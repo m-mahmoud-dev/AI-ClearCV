@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "@fontsource-variable/figtree";
+
+/* Project colours. Each one becomes a Tailwind class, for example bg-brand. */
+@theme {
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --color-ink: #14251f;
+  --color-muted: #52635c;
+  --color-line: #dce4df;
+  --color-mist: #f3f7f4;
+  --color-brand: #0f6b4f;
+  --color-brand-dark: #0a4f3a;
+  --color-warn: #96520a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
